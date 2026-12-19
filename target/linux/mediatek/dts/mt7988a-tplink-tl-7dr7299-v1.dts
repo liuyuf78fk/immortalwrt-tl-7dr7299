@@ -284,7 +284,8 @@
 	switch@1d {
 		compatible = "realtek,rtl8372n";
 		reg = <29>;
-		reset-gpios = <&pio 57 GPIO_ACTIVE_HIGH>;
+		//reset-gpios = <&pio 57 GPIO_ACTIVE_HIGH>;
+		reset-gpios = <&pio 57 GPIO_ACTIVE_LOW>;
 		dsa,member = <1 0>;
 
 		extra-init =
